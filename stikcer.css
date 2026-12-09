@@ -1,0 +1,218 @@
+/* ===== Location Button ===== */
+.dt-bar {
+  display: flex;
+  align-items: stretch;
+}
+
+.dt-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 14px 8px 12px;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 50px;
+  background: var(--dt-sand);
+  color: var(--dt-deep);
+  font-size: 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.dt-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #ffe9ad;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.dt-btn:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.dt-btn:disabled {
+  cursor: wait;
+  opacity: 0.85;
+}
+
+.dt-btn.is-loading i {
+  animation: dt-pulse 1s ease-in-out infinite;
+}
+
+@keyframes dt-pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.35); }
+}
+
+/* Make the scrolling part take remaining space */
+.dt-window {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Small screens */
+@media (max-width: 576px) {
+  .dt-btn {
+    margin: 6px 8px;
+    padding: 7px 12px;
+    font-size: 0.8rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Moving date and time strip =====
+   Change these colors to match your site. */
+:root {
+  --dt-deep: #053c59;
+  --dt-ocean: #0b7ea8;
+  --dt-sand: #f6d98a;
+  --dt-text: #ffffff;
+}
+
+.dt-bar {
+  background: linear-gradient(90deg, var(--dt-deep) 0%, var(--dt-ocean) 100%);
+  color: var(--dt-text);
+  border-top: 3px solid var(--dt-sand);
+  box-shadow: 0 -4px 14px rgba(5, 60, 89, 0.25);
+  overflow: hidden;
+}
+
+.dt-window {
+  overflow: hidden;
+  padding: 12px 0;
+  /* soft fade at both edges */
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 40px, #000 calc(100% - 40px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 40px, #000 calc(100% - 40px), transparent 100%);
+}
+
+.dt-track {
+  display: flex;
+  width: max-content;
+  animation: dt-scroll 25s linear infinite;
+}
+
+.dt-group {
+  flex: 0 0 auto;
+  min-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 28px;
+  padding-right: 28px;
+}
+
+.dt-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.dt-item i {
+  color: var(--dt-sand);
+}
+
+.dt-sep {
+  color: var(--dt-sand);
+  opacity: 0.7;
+}
+
+@keyframes dt-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@media (max-width: 576px) {
+  .dt-item {
+    font-size: 0.85rem;
+  }
+}
+
+
+
+
+
+
+/* ===== Location Button ===== */
+.dt-bar {
+  display: flex;
+  align-items: stretch;
+}
+
+.dt-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 14px 8px 12px;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 50px;
+  background: var(--dt-sand);
+  color: var(--dt-deep);
+  font-size: 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.dt-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #ffe9ad;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.dt-btn:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.dt-btn:disabled {
+  cursor: wait;
+  opacity: 0.85;
+}
+
+.dt-btn.is-loading i {
+  animation: dt-pulse 1s ease-in-out infinite;
+}
+
+@keyframes dt-pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.35); }
+}
+
+/* Make the scrolling part take remaining space */
+.dt-window {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Small screens */
+@media (max-width: 576px) {
+  .dt-btn {
+    margin: 6px 8px;
+    padding: 7px 12px;
+    font-size: 0.8rem;
+  }
+}
+

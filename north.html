@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="eproject.css">
+    <link rel="stylesheet" href="stikcer.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+ <!-- Leaflet Map -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark beach-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="logo2.svg" alt="Sandy Shores logo" width="48" height="48" class="beach-logo me-2"> Beautiful Beaches</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Zone wise
+  </a>
+  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+    <li><a class="dropdown-item" href="south.html">South</a></li>
+    <li><a class="dropdown-item active" aria-current="page" href="north.html">North</a></li>
+    <li><a class="dropdown-item" href="west.html">West</a></li>
+    <li><a class="dropdown-item" href="east.html">East</a></li>
+  </ul>
+</li>
+          
+        <li class="nav-item">
+          <a class="nav-link" href="gallery.html">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact us.html">Contact</a>
+    
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="queries.html">Queries</a>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+         <li class="nav-item">
+  <a class="nav-link su-nav-btn" href="signup.html">Sign Up</a>
+</li>
+      </ul>
+    </div>
+  </div>
+</nav>
+       
+
+
+<div class="container my-5">
+  <div class="row g-4 align-items-start">
+
+    <div class="col-12 col-md-4 beach-col">
+      <div class="card info-card">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/3d/d3/c7/caption.jpg?w=1000&h=-1&s=1" class="card-img-top" alt="Beach 1">
+        <div class="card-body">
+          <h5 class="card-title">Waikiki Beach </h5>
+          <p class="card-text">Discover Waikiki Beach in Hawaii, one of the world's most beautiful tropical destinations. Enjoy golden sands, crystal-clear waters, exciting surfing adventures, and breathtaking views of Diamond Head. Whether you want relaxation, adventure, or a memorable family holiday, Waikiki Beach is the perfect destination!</p>
+          <button type="button" class="btn info-btn" data-bs-toggle="modal" data-bs-target="#beach1Modal">
+            Read more
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4 beach-col">
+      <div class="card info-card">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/ba/d9/39/entering-the-bay.jpg?w=1000&h=-1&s=1" class="card-img-top" alt="Beach 2">
+        <div class="card-body">
+          <h5 class="card-title">Maya Bay Beach </h5>
+          <p class="card-text">Explore the breathtaking beauty of Maya Bay in Thailand! Surrounded by magnificent limestone cliffs and crystal-clear turquoise waters, this tropical paradise offers unforgettable scenery and amazing photography opportunities. Discover one of the world's most beautiful beach destinations and enjoy a memorable island adventure!</p>
+          <button type="button" class="btn info-btn" data-bs-toggle="modal" data-bs-target="#beach2Modal">
+            Read more
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4 beach-col">
+      <div class="card info-card">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/74/90/4b/caption.jpg?w=1000&h=-1&s=1" class="card-img-top" alt="Beach 3">
+        <div class="card-body">
+          <h5 class="card-title"> Elafonissi Beach</h5>
+          <p class="card-text">Visit Elafonissi Beach in Greece and experience its magical pink-tinted sands, crystal-clear turquoise waters, and beautiful natural surroundings. Relax beside the peaceful lagoon, enjoy swimming, explore the stunning coastline, and capture unforgettable holiday memories. It is a perfect destination for a dream beach vacation!</p>
+          <button type="button" class="btn info-btn" data-bs-toggle="modal" data-bs-target="#beach3Modal">
+            Read more
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+<!-- Beach 1 -->
+<div class="modal fade" id="beach1Modal" tabindex="-1" aria-labelledby="beach1Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+    <div class="modal-content beach-modal">
+      <div class="modal-header">
+        <h5 class="modal-title" id="beach1Label"> Waikiki Beach</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/3d/d3/c7/caption.jpg?w=1000&h=-1&s=1" class="img-fluid mb-3" alt="Beach 1">
+        <p><h3></h3>Waikiki Beach is one of the world's most famous beaches, located in Honolulu, Hawaii. It is known for its golden sand, clear blue water, surfing culture, luxury hotels, and beautiful views of Diamond Head volcanic crater. It attracts millions of visitors who enjoy beach activities and tropical holidays.</p>
+        <p><h3>Location details:</h3>Area: Waikiki, Honolulu
+
+
+
+<h5>Island</h5>: Oahu <br>
+<h5> Hawaii <br>
+<h5>Country:</h5> United States <br>
+<h5>Nearest city:</h5> Honolulu <br>
+<h5>Nearest airport:</h5> Daniel K. Inouye International Airport <br>
+<h5>Region:</h5> Northern Hemisphere</p>
+<p><h3>Main attractions:</h3>Beautiful golden sandy coastline. <br>
+Famous Diamond Head crater views. <br>
+Luxury beachfront hotels and resorts. <br>
+Beautiful ocean sunsets. <br>
+Shopping centres and beachside restaurants.</p>
+<p><h3>Activities:</h3>Surfing, swimming, paddleboarding, canoe rides, snorkelling, and beach photography.</p>
+<p><h3>Best time to visit:</h3>April to June and September to November for generally pleasant weather and fewer crowds.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn info-btn" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Beach 2 -->
+<div class="modal fade" id="beach2Modal" tabindex="-1" aria-labelledby="beach2Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+    <div class="modal-content beach-modal">
+      <div class="modal-header">
+        <h5 class="modal-title" id="beach2Label">Maya Bay Beach</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/79/4a/5e/caption.jpg?w=1000&h=-1&s=1" alt="">
+        <p>Maya Bay is a world-famous tropical beach located on Phi Phi Leh Island in Thailand. It is surrounded by enormous limestone cliffs and beautiful turquoise water. The beach became internationally famous for its stunning natural scenery and appearance in the movie The Beach.
+        </p>
+        <p><h3>Location details:</h3>Island: Phi Phi Leh <br>
+<h5>Area:</h5> Krabi Province <br>
+<h5>Country:</h5> Thailand <br>
+<h5>Nearest major town:</h5> Ao Nang <br>
+<h5>Nearest airport:</h5> Krabi International Airport <br>
+<h5>Region:</h5> Southern Thailand <br>
+<h5>Region of the world:</h5> Northern Hemisphere</p>
+<p><h3>Main attractions:</h3>Beautiful turquoise lagoon. <br>
+Tall limestone cliffs. <br>
+White sandy beach. <br>
+Tropical marine environment. <br>
+Famous movie filming location.</p>
+<p><h3>Activities:</h3>Boat sightseeing, photography, swimming in permitted areas, and exploring nearby islands. Swimming at Maya Bay itself is restricted to protect marine life.</p>
+<p><h3>Best time to visit:</h3>November to April, subject to weather and park access. The bay also closes periodically for environmental recovery.</p>
+ 
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn info-btn" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Beach 3 -->
+<div class="modal fade" id="beach3Modal" tabindex="-1" aria-labelledby="beach3Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+    <div class="modal-content beach-modal">
+      <div class="modal-header">
+        <h5 class="modal-title" id="beach3Label">Elafonissi Beach</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/74/90/4b/caption.jpg?w=1000&h=-1&s=1" class="card-img-top" alt="Beach 3">
+        <p>Elafonissi Beach is a beautiful and internationally famous beach located on the island of Crete, Greece. It is especially famous for its pink-tinted sand, shallow turquoise lagoon, and stunning natural scenery. It is a wonderful destination for families, couples, and nature lovers.</p>
+        <p><h3>Location details:</h3>
+<h5>Area:</h5> Elafonissi
+<h5>Island:</h5> Crete
+<h5>Region:</h5> Chania
+<h5>Country:</h5> Greece
+<h5>Nearest major city:</h5> Chania
+<h5>Nearest airport: </h5>Chania International Airport
+<h5>Region of the world:</h5> Northern Hemisphere</p>
+<p><h3>Main attractions:
+</h3>
+Unique pink-tinted sandy coastline. <br>
+Beautiful turquoise lagoon. <br>
+Natural sand dunes and clear water. <br>
+Protected natural environment. <br>
+Beautiful photography locations.</p>
+<p><h3>Activities:</h3>Swimming, snorkelling, relaxing on the beach, walking through shallow water, and photography.</p>
+<p><h3>Best time to visit:</h3>May to October. May, June, September, and October are particularly good for avoiding the busiest crowds.</p>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn info-btn" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Date, Time & Location Strip -->
+<section class="dt-bar" aria-label="Current date, time and location">
+  
+  <!-- Location Button -->
+  <button type="button" class="dt-btn" id="locationBtn">
+    <i class="bi bi-crosshair"></i>
+    <span class="dt-btn-text">My Location</span>
+  </button>
+
+  <!-- Scrolling Date & Time -->
+  <div class="dt-window">
+    <div class="dt-track">
+      <div class="dt-group">
+        <span class="dt-item">
+          <i class="bi bi-calendar3"></i>
+          <span class="dt-date">Loading date...</span>
+        </span>
+        <span class="dt-sep">✦</span>
+        <span class="dt-item">
+          <i class="bi bi-clock-fill"></i>
+          <span class="dt-time">Loading time...</span>
+        </span>
+        <span class="dt-sep">✦</span>
+        <span class="dt-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span class="dt-place">Press My Location</span>
+        </span>
+        <span class="dt-sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Location Map Modal -->
+<div class="modal fade" id="locationModal" tabindex="-1" aria-labelledby="locationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header" style="background: #053c59; color: white;">
+        <h5 class="modal-title" id="locationModalLabel">
+          <i class="bi bi-geo-alt-fill me-2"></i>
+          <span id="modalLocationName">Your Location</span>
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div id="map" style="height: 420px; width: 100%;"></div>
+      </div>
+      <div class="modal-footer">
+        <a id="openInMaps" href="#" target="_blank" class="btn btn-outline-primary">
+          <i class="bi bi-box-arrow-up-right"></i> Open in Google Maps
+        </a>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<footer class="beach-footer">
+  <div class="container">
+    <div class="row g-4 py-5">
+
+      <!-- Brand -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <a class="footer-brand d-flex align-items-center mb-3" href="#">
+          <img src="logo2.svg" alt="Beautiful Beaches logo" width="44" height="44" class="me-2">
+          Beautiful Beaches
+        </a>
+        <p class="footer-text">Discover the most beautiful beaches, from calm shores to sunset views. Plan your next trip by zone.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick links -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="contact us.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Zones -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title">Zones</h6>
+        <ul class="footer-links">
+          <li><a href="#">South</a></li>
+          <li><a href="north.html">North</a></li>
+          <li><a href="#">West</a></li>
+          <li><a href="#">East</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <h6 class="footer-title">Contact</h6>
+        <ul class="footer-links footer-contact">
+          <li><i class="bi bi-geo-alt-fill"></i> Your address, City, Country</li>
+          <li><i class="bi bi-envelope-fill"></i> info@beautifulbeaches.com</li>
+          <li><i class="bi bi-telephone-fill"></i> +00 000 0000000</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container text-center">
+      &copy; 2026 Beautiful Beaches. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="eproject.js"></script>
+<script src="stikcer.js"></script>
+</html>

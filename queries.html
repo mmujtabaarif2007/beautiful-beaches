@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queries - Beautiful Beaches</title>
+    <link rel="stylesheet" href="eproject.css">
+    <link rel="stylesheet" href="stikcer.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+ <!-- Leaflet Map -->
+  <link rel="stylesheet" href="stikcer.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark beach-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="eproject.html">
+        <img src="logo2.svg" alt="Sandy Shores logo" width="48" height="48" class="beach-logo me-2"> Beautiful Beaches</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Zone wise
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="north.html">North</a></li>
+            <li><a class="dropdown-item" href="west.html">West</a></li>
+            <li><a class="dropdown-item" href="east.html">East</a></li>
+            <li><a class="dropdown-item" href="south.html">South</a></li>
+            <li><hr class="dropdown-divider"></li>
+            
+          </ul>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="gallery.html">Gallery</a>
+        </li>
+        
+        <li class="nav-item">
+  <a class="nav-link" href="contact us.html">Contact</a>
+</li>
+<li class="nav-item">
+         <a class="nav-link active" aria-current="page" href="queries.html">Queries</a>
+</li>
+ <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+        <li class="nav-item">
+  <a class="nav-link su-nav-btn" href="signup.html">Sign Up</a>
+</li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="qp-hero">
+  <div class="container">
+    <span class="qp-pill"><i class="bi bi-chat-dots-fill me-2"></i>Queries Corner</span>
+    <h1>Curious About a Coastline?</h1>
+    <p>Wondering about the best season to visit, what to pack, or which zone suits your family? Send us your question and browse the answers other beach lovers found helpful.</p>
+  </div>
+  <div class="qp-wave"></div>
+</header>
+
+<!-- HIGHLIGHTS -->
+<section class="container qp-highlights">
+  <div class="row g-4">
+    <div class="col-12 col-md-4">
+      <div class="qp-mini">
+        <i class="bi bi-sun-fill"></i>
+        <h3>Season Advice</h3>
+        <p>Find out when the water is calmest and the weather is kindest.</p>
+      </div>
+    </div>
+    <div class="col-12 col-md-4">
+      <div class="qp-mini">
+        <i class="bi bi-compass-fill"></i>
+        <h3>Zone Guidance</h3>
+        <p>North, south, east or west? We help you pick the right direction.</p>
+      </div>
+    </div>
+    <div class="col-12 col-md-4">
+      <div class="qp-mini">
+        <i class="bi bi-backpack2-fill"></i>
+        <h3>Packing Tips</h3>
+        <p>Learn what to bring for a comfortable, stress-free day by the sea.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN -->
+<main class="container my-5">
+  <div class="row g-4">
+
+    <!-- FORM -->
+    <div class="col-12 col-lg-6">
+      <div class="qp-form-card">
+        <div class="qp-form-head">
+          <i class="bi bi-pencil-square"></i>
+          <h2>Send Us Your Question</h2>
+          <p>Fill in the details and we will get back to you.</p>
+        </div>
+
+        <form id="qpForm" class="qp-form-body">
+          <div class="mb-3">
+            <label for="qpName" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="qpName" placeholder="Your name" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="qpEmail" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="qpEmail" placeholder="name@example.com" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="qpTopic" class="form-label">What is it about?</label>
+            <select class="form-select" id="qpTopic" required>
+              <option value="" selected disabled>Choose a subject</option>
+              <option>Best time to visit</option>
+              <option>Choosing a zone</option>
+              <option>Safety and swimming</option>
+              <option>Family and kids</option>
+              <option>Travel and transport</option>
+              <option>Something else</option>
+            </select>
+          </div>
+
+          <div class="mb-4">
+            <label for="qpMessage" class="form-label">Your Question</label>
+            <textarea class="form-control" id="qpMessage" rows="5" placeholder="Tell us what you would like to know..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn qp-btn">
+            <i class="bi bi-send-fill me-2"></i>Post My Question
+          </button>
+          <div id="qpThanks" class="qp-thanks d-none">
+            <i class="bi bi-check-circle-fill me-2"></i>Thank you! Your question has been added below.
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="col-12 col-lg-6">
+
+      <!-- Submitted -->
+      <section class="qp-panel">
+        <div class="qp-panel-title">
+          <i class="bi bi-chat-left-text-fill"></i>
+          <h2>Questions You Posted</h2>
+        </div>
+        <p id="qpEmpty" class="qp-empty">Nothing here yet. Once you post a question, it will appear in this list.</p>
+        <ul id="qpList" class="qp-list"></ul>
+        <button type="button" id="qpClear" class="btn qp-clear d-none">Clear list</button>
+      </section>
+
+      <!-- FAQ -->
+      <section class="qp-panel">
+        <div class="qp-panel-title">
+          <i class="bi bi-lightbulb-fill"></i>
+          <h2>Popular Answers</h2>
+        </div>
+
+        <details class="qp-faq">
+          <summary>When is the calmest time to swim?</summary>
+          <p>Early mornings and the cooler months usually bring gentler waves. Always check the local flags and ask a lifeguard before entering the water.</p>
+        </details>
+
+        <details class="qp-faq">
+          <summary>Are the beaches suitable for young children?</summary>
+          <p>Many shores have shallow, sheltered areas that are ideal for families. Bring sun protection, plenty of water and keep little ones within sight.</p>
+        </details>
+
+        <details class="qp-faq">
+          <summary>Can I book a trip through this website?</summary>
+          <p>We focus on guiding you to the right beach. Bookings are handled by the travel partners mentioned on our pages.</p>
+        </details>
+
+        <details class="qp-faq">
+          <summary>Where is my posted question saved?</summary>
+          <p>Only on your own device, in this browser. Clearing your browser data will remove it.</p>
+        </details>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+
+
+<!-- Date, Time & Location Strip -->
+<section class="dt-bar" aria-label="Current date, time and location">
+  
+  <!-- Location Button -->
+  <button type="button" class="dt-btn" id="locationBtn">
+    <i class="bi bi-crosshair"></i>
+    <span class="dt-btn-text">My Location</span>
+  </button>
+
+  <!-- Scrolling Date & Time -->
+  <div class="dt-window">
+    <div class="dt-track">
+      <div class="dt-group">
+        <span class="dt-item">
+          <i class="bi bi-calendar3"></i>
+          <span class="dt-date">Loading date...</span>
+        </span>
+        <span class="dt-sep">✦</span>
+        <span class="dt-item">
+          <i class="bi bi-clock-fill"></i>
+          <span class="dt-time">Loading time...</span>
+        </span>
+        <span class="dt-sep">✦</span>
+        <span class="dt-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span class="dt-place">Press My Location</span>
+        </span>
+        <span class="dt-sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Location Map Modal -->
+<div class="modal fade" id="locationModal" tabindex="-1" aria-labelledby="locationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header" style="background: #053c59; color: white;">
+        <h5 class="modal-title" id="locationModalLabel">
+          <i class="bi bi-geo-alt-fill me-2"></i>
+          <span id="modalLocationName">Your Location</span>
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div id="map" style="height: 420px; width: 100%;"></div>
+      </div>
+      <div class="modal-footer">
+        <a id="openInMaps" href="#" target="_blank" class="btn btn-outline-primary">
+          <i class="bi bi-box-arrow-up-right"></i> Open in Google Maps
+        </a>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<footer class="beach-footer">
+  <div class="container">
+    <div class="row g-4 py-5">
+
+      <!-- Brand -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <a class="footer-brand d-flex align-items-center mb-3" href="#">
+          <img src="logo2.svg" alt="Beautiful Beaches logo" width="44" height="44" class="me-2">
+          Beautiful Beaches
+        </a>
+        <p class="footer-text">Discover the most beautiful beaches, from calm shores to sunset views. Plan your next trip by zone.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick links -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="eproject.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="contact us.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Zones -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title">Zones</h6>
+        <ul class="footer-links">
+          <li><a href="#">South</a></li>
+          <li><a href="north.html">North</a></li>
+          <li><a href="#">West</a></li>
+          <li><a href="#">East</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <h6 class="footer-title">Contact</h6>
+        <ul class="footer-links footer-contact">
+          <li><i class="bi bi-geo-alt-fill"></i> Your address, City, Country</li>
+          <li><i class="bi bi-envelope-fill"></i> info@beautifulbeaches.com</li>
+          <li><i class="bi bi-telephone-fill"></i> +00 000 0000000</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container text-center">
+      &copy; 2026 Beautiful Beaches. All rights reserved.
+    </div>
+  </div>
+</footer>
+<script src="eproject.js"></script>
+<script src="stikcer.js"></script>
+</body>
+
+</html>
+
+

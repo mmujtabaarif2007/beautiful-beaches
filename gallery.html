@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="eproject.css">
+    <link rel="stylesheet" href="stikcer.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!-- Leaflet Map -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark beach-navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="eproject.html">
+            <img src="logo2.svg" alt="Sandy Shores logo" width="48" height="48" class="beach-logo me-2"> Beautiful Beaches</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Zone wise
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="south.html">South</a></li>
+                <li><a class="dropdown-item" href="north.html">North</a></li>
+                <li><a class="dropdown-item" href="west.html">West</a></li>
+                <li><a class="dropdown-item" href="east.html">East</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">All Beaches</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+  <a class="nav-link active" aria-current="page" href="gallery.html">Gallery</a>
+</li>
+<li class="nav-item">
+  <a class="nav-link" href="contact us.html">Contact</a>
+</li>
+             <li class="nav-item">
+          <a class="nav-link" href="queries.html">Queries</a>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+             <li class="nav-item">
+  <a class="nav-link su-nav-btn" href="signup.html">Sign Up</a>
+</li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    
+
+
+<div class="gallery-heading"><h2>🌴 Tropical</h2></div>
+
+   <div class="container my-5">
+  <div id="carouselExampleControls" class="carousel slide beach-carousel" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://images.pexels.com/photos/2549017/pexels-photo-2549017.jpeg" class="d-block w-100" alt="Beach 1">
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.pexels.com/photos/17233027/pexels-photo-17233027.jpeg" class="d-block w-100" alt="Beach 2">
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.pexels.com/photos/4179962/pexels-photo-4179962.jpeg" class="d-block w-100" alt="Beach 3">
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.pexels.com/photos/33732032/pexels-photo-33732032.jpeg" class="d-block w-100" alt="Beach 3">
+      </div><div class="carousel-item">
+        <img src="https://images.pexels.com/photos/2260967/pexels-photo-2260967.jpeg" class="d-block w-100" alt="Beach 3">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+<div class="gallery-heading"><h2>🤍 White Sand</h2></div>
+<div class="container my-5">
+  <div id="whiteSlider" class="carousel slide beach-carousel" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://media.istockphoto.com/id/1066445676/photo/red-tide-beach-florida.jpg?b=1&s=612x612&w=0&k=20&c=mioSPDqE2aDzt14WJeN0buyEd3wjI8G42kJIx5e4MlU=" class="d-block w-100" alt="White sand beach 1">
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.pexels.com/photos/12858541/pexels-photo-12858541.jpeg" class="d-block w-100" alt="White sand beach 2">
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.pexels.com/photos/37594006/pexels-photo-37594006.jpeg" class="d-block w-100" alt="White sand beach 3">
+      </div>
+      <div class="carousel-item ">
+        <img src="https://images.pexels.com/photos/12628314/pexels-photo-12628314.jpeg" class="d-block w-100" alt="white sand beach 4">
+      </div>
+      <div class="carousel-item ">
+        <img src="https://images.pexels.com/photos/14920358/pexels-photo-14920358.jpeg" class="d-block w-100" alt="white sand beach 5">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#whiteSlider" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#whiteSlider" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+
+
+
+
+<div class="gallery-heading"><h2>🌸 Pink Sand</h2></div>
+<div class="container my-5">
+  <div id="pinkSlider" class="carousel slide beach-carousel" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://images.pexels.com/photos/2598042/pexels-photo-2598042.jpeg" class="d-block w-100" alt="Pink sand beach 1">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/509546436/photo/moon-gazing.jpg?s=612x612&w=0&k=20&c=fO4M1LA52hRfC2f04J2sAD92HhQopQuJUE4uFXHIgJg=" class="d-block w-100" alt="Pink sand beach 2">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/1303907126/photo/sunset-mood-on-the-beach-at-mendocino.jpg?s=612x612&w=0&k=20&c=LiTIdNEl3CHu05Y8v6uC2mqVZlwgUb4o5hUINyVSpzA=" class="d-block w-100" alt="Pink sand beach 3">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/1543463300/photo/multicolored-sky-after-sunset-in-scandinavia-pink-sky-after-sunset-on-the-beach-in-denmark.jpg?s=612x612&w=0&k=20&c=GsRA9gecofhZ1owMKrp5pXGdTWplpHSgazvsvUEfb-o=" class="d-block w-100" alt="Pink sand beach 3">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/2074779541/photo/tropical-pink-sandy-beach-with-clear-turquoise-water-at-komodo-islands-in-indonesia.jpg?s=612x612&w=0&k=20&c=BvB4wGWaF9Bz_Vz3bDSJMB7tR0nHeHTzgw59MX1lwLk=" class="d-block w-100" alt="Pink sand beach 3">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#pinkSlider" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#pinkSlider" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+
+
+<div class="gallery-heading"><h2>🖤 Black Sand</h2></div>
+<div class="container my-5">
+  <div id="blackSlider" class="carousel slide beach-carousel" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://media.istockphoto.com/id/532916339/photo/la-gomera-playa-del-trigo.jpg?s=612x612&w=0&k=20&c=4hEUht7Nf-RTYk23o8HFiJBaIeMREZUM6Oo6YTMOQG4=" class="d-block w-100" alt="Black sand beach 1">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/1387372636/photo/iceland-aurora-vestrahorn-polar-lights-winter-night-panorama-stock-photo.jpg?s=612x612&w=0&k=20&c=L_3nsqAaVCZ74rzwlrDPlFTGdVaDFU6k8VWGvLr1zCM=" class="d-block w-100" alt="Black sand beach 2">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/2288772318/photo/person-on-famara-beach-at-sunset-lanzarote.jpg?s=612x612&w=0&k=20&c=Q25O0qWQFS3kfliLZf2ZYYBsF41ACpPJuer2-o1gILE=" class="d-block w-100" alt="Black sand beach 3">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/1208509818/photo/black-beach.jpg?s=612x612&w=0&k=20&c=H1zoWOYw9Pv7HlaIBzgQTDmSAxde_vens2GI-kobQhk=" class="d-block w-100" alt="Black sand beach 2">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/531715865/photo/corcovado-rainbow.jpg?s=612x612&w=0&k=20&c=G5OTXmRxL2hqltKfb3Oq3-ZDZGuOmBY3uqZepYLfIds=" class="d-block w-100" alt="Black sand beach 2">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#blackSlider" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#blackSlider" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+
+
+<!-- Date, Time & Location Strip -->
+<section class="dt-bar" aria-label="Current date, time and location">
+  
+  <!-- Location Button -->
+  <button type="button" class="dt-btn" id="locationBtn">
+    <i class="bi bi-crosshair"></i>
+    <span class="dt-btn-text">My Location</span>
+  </button>
+
+  <!-- Scrolling Date & Time -->
+  <div class="dt-window">
+    <div class="dt-track">
+      <div class="dt-group">
+        <span class="dt-item">
+          <i class="bi bi-calendar3"></i>
+          <span class="dt-date">Loading date...</span>
+        </span>
+        <span class="dt-sep">✦</span>
+        <span class="dt-item">
+          <i class="bi bi-clock-fill"></i>
+          <span class="dt-time">Loading time...</span>
+        </span>
+        <span class="dt-sep">✦</span>
+        <span class="dt-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span class="dt-place">Press My Location</span>
+        </span>
+        <span class="dt-sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Location Map Modal -->
+<div class="modal fade" id="locationModal" tabindex="-1" aria-labelledby="locationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header" style="background: #053c59; color: white;">
+        <h5 class="modal-title" id="locationModalLabel">
+          <i class="bi bi-geo-alt-fill me-2"></i>
+          <span id="modalLocationName">Your Location</span>
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div id="map" style="height: 420px; width: 100%;"></div>
+      </div>
+      <div class="modal-footer">
+        <a id="openInMaps" href="#" target="_blank" class="btn btn-outline-primary">
+          <i class="bi bi-box-arrow-up-right"></i> Open in Google Maps
+        </a>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <footer class="beach-footer">
+  <div class="container">
+    <div class="row g-4 py-5">
+
+      <!-- Brand -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <a class="footer-brand d-flex align-items-center mb-3" href="#">
+          <img src="logo2.svg" alt="Beautiful Beaches logo" width="44" height="44" class="me-2">
+          Beautiful Beaches
+        </a>
+        <p class="footer-text">Discover the most beautiful beaches, from calm shores to sunset views. Plan your next trip by zone.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick links -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="contact us.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Zones -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-title">Zones</h6>
+        <ul class="footer-links">
+          <li><a href="#">South</a></li>
+          <li><a href="north.html">North</a></li>
+          <li><a href="#">West</a></li>
+          <li><a href="#">East</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <h6 class="footer-title">Contact</h6>
+        <ul class="footer-links footer-contact">
+          <li><i class="bi bi-geo-alt-fill"></i> Your address, City, Country</li>
+          <li><i class="bi bi-envelope-fill"></i> info@beautifulbeaches.com</li>
+          <li><i class="bi bi-telephone-fill"></i> +00 000 0000000</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container text-center">
+      &copy; 2026 Beautiful Beaches. All rights reserved.
+    </div>
+  </div>
+</footer>
+ 
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+<script src="stikcer.js"></script>
+
+</body>
+    
+
+</html
+
