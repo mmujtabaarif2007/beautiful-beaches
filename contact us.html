@@ -155,11 +155,18 @@
 <!-- Date, Time & Location Strip -->
 <section class="dt-bar" aria-label="Current date, time and location">
   
-  <!-- Location Button -->
+ <!-- Location Button + Visitor Counter -->
+<div class="dt-left">
   <button type="button" class="dt-btn" id="locationBtn">
     <i class="bi bi-crosshair"></i>
     <span class="dt-btn-text">My Location</span>
   </button>
+
+  <div class="visitor-counter">
+    <i class="bi bi-eye-fill"></i>
+    Visits: <span id="visitor-count">0</span>
+  </div>
+</div>
 
   <!-- Scrolling Date & Time -->
   <div class="dt-window">
@@ -283,4 +290,5 @@
 </body>
 <script src="eproject.js"></script>
 <script src="stikcer.js"></script>
+<script src="visitor.js"></script>
 </html

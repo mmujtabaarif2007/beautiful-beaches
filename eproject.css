@@ -1330,3 +1330,31 @@
 
 
 
+/* ===== visitor counter below location button ===== */
+.dt-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.visitor-counter {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  background: #fff3d6;           /* sand */
+  color: #0b2a4a;                /* navy */
+  border: 2px solid #87ceeb;     /* sky */
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.visitor-counter i {
+  color: #ff7f50;                /* coral */
+}

@@ -228,11 +228,19 @@ Dongbaekseom Island and coastal scenery.</p>
 <!-- Date, Time & Location Strip -->
 <section class="dt-bar" aria-label="Current date, time and location">
   
-  <!-- Location Button -->
+ <!-- Location Button + Visitor Counter -->
+<div class="dt-left">
   <button type="button" class="dt-btn" id="locationBtn">
     <i class="bi bi-crosshair"></i>
     <span class="dt-btn-text">My Location</span>
   </button>
+
+  <div class="visitor-counter">
+    <i class="bi bi-eye-fill"></i>
+    Visits: <span id="visitor-count">0</span>
+  </div>
+</div>
+
 
   <!-- Scrolling Date & Time -->
   <div class="dt-window">
@@ -350,4 +358,5 @@ Dongbaekseom Island and coastal scenery.</p>
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
 <script src="eproject.js"></script>
 <script src="stikcer.js"></script>
+<script src="visitor.js"></script>
 </html>
